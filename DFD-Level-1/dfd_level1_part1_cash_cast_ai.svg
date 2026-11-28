@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1660" height="1484" viewBox="0 0 1660 1484">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#000000" />
+    </marker>
+  </defs>
+  <rect width="1660" height="1484" fill="#ffffff" />
+  <rect x="50" y="46" width="190" height="126" fill="#ffffff" stroke="#000000" stroke-width="1.35" />
+  <text x="145.0" y="115.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#000000">ผู้ใช้งานผ่านระบบline</text>
+  <rect x="670" y="46" width="240" height="126" rx="18" ry="18" fill="#ffffff" stroke="#000000" stroke-width="1.35" />
+  <line x1="670" y1="80" x2="910" y2="80" stroke="#000000" stroke-width="1.25" />
+  <text x="790.0" y="69" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" text-anchor="middle" fill="#000000">1.0</text>
+  <text x="790.0" y="132.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#000000">จัดการข้อมูลผู้ใช้</text>
+  <polyline points="240,108.0 670,108.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="103.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลผู้ใช้งานเข้าสู่ระบบ LINE</text>
+  <polyline points="670,144.0 240,144.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="139.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลการเข้าสู่ระบบผู้ใช้งาน</text>
+  <polyline points="1610,94.0 1310,94.0 1310,158.0 1610,158.0" fill="none" stroke="#000000" stroke-width="1.35" />
+  <line x1="1358" y1="94.0" x2="1358" y2="158.0" stroke="#000000" stroke-width="1.25" />
+  <text x="1334.0" y="132.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">D1</text>
+  <text x="1484.0" y="132.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">ข้อมูลผู้ใช้งาน</text>
+  <polyline points="910,112.0 1310,112.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="1110.0" y="107.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลผู้ใช้งาน</text>
+  <polyline points="1310,140.0 910,140.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="1110.0" y="135.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลผู้ใช้งาน</text>
+  <rect x="50" y="214" width="190" height="238" fill="#ffffff" stroke="#000000" stroke-width="1.35" />
+  <text x="145.0" y="339.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#000000">ผู้ใช้งานผ่านระบบline</text>
+  <rect x="670" y="214" width="240" height="238" rx="18" ry="18" fill="#ffffff" stroke="#000000" stroke-width="1.35" />
+  <line x1="670" y1="248" x2="910" y2="248" stroke="#000000" stroke-width="1.25" />
+  <text x="790.0" y="237" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" text-anchor="middle" fill="#000000">2.0</text>
+  <text x="790.0" y="356.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#000000">จัดการรายรับ</text>
+  <polyline points="240,304.0 670,304.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="299.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายรับที่ต้องการเพิ่ม</text>
+  <polyline points="240,332.0 670,332.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="327.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายรับที่แก้ไข</text>
+  <polyline points="240,360.0 670,360.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="355.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายรับที่ลบ</text>
+  <polyline points="670,396.0 240,396.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="391.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">รายงานข้อมูลรายรับที่เพิ่ม</text>
+  <polyline points="1610,256.0 1310,256.0 1310,304.0 1610,304.0" fill="none" stroke="#000000" stroke-width="1.35" />
+  <line x1="1358" y1="256.0" x2="1358" y2="304.0" stroke="#000000" stroke-width="1.25" />
+  <text x="1334.0" y="286.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">D1</text>
+  <text x="1484.0" y="286.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">ข้อมูลผู้ใช้งาน</text>
+  <polyline points="1310,280.0 910,280.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="1110.0" y="275.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลผู้ใช้งาน</text>
+  <polyline points="1610,318.0 1310,318.0 1310,382.0 1610,382.0" fill="none" stroke="#000000" stroke-width="1.35" />
+  <line x1="1358" y1="318.0" x2="1358" y2="382.0" stroke="#000000" stroke-width="1.25" />
+  <text x="1334.0" y="356.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">D2</text>
+  <text x="1484.0" y="356.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">ข้อมูลธุรกรรม</text>
+  <polyline points="910,336.0 1310,336.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="1110.0" y="331.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายรับที่เพิ่ม/แก้ไข/ลบ</text>
+  <polyline points="1310,364.0 910,364.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="1110.0" y="359.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลธุรกรรมรายรับ</text>
+  <polyline points="1610,396.0 1310,396.0 1310,444.0 1610,444.0" fill="none" stroke="#000000" stroke-width="1.35" />
+  <line x1="1358" y1="396.0" x2="1358" y2="444.0" stroke="#000000" stroke-width="1.25" />
+  <text x="1334.0" y="426.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">D3</text>
+  <text x="1484.0" y="426.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">หมวดหมู่รายการ</text>
+  <polyline points="1310,420.0 910,420.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="1110.0" y="415.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลหมวดหมู่รายการ</text>
+  <rect x="50" y="494" width="190" height="238" fill="#ffffff" stroke="#000000" stroke-width="1.35" />
+  <text x="145.0" y="619.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#000000">ผู้ใช้งานผ่านระบบline</text>
+  <rect x="670" y="494" width="240" height="238" rx="18" ry="18" fill="#ffffff" stroke="#000000" stroke-width="1.35" />
+  <line x1="670" y1="528" x2="910" y2="528" stroke="#000000" stroke-width="1.25" />
+  <text x="790.0" y="517" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" text-anchor="middle" fill="#000000">3.0</text>
+  <text x="790.0" y="636.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#000000">จัดการรายจ่าย</text>
+  <polyline points="240,584.0 670,584.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="579.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายจ่ายที่ต้องการเพิ่ม</text>
+  <polyline points="240,612.0 670,612.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="607.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายจ่ายที่แก้ไข</text>
+  <polyline points="240,640.0 670,640.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="635.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายจ่ายที่ลบ</text>
+  <polyline points="670,676.0 240,676.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="671.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">รายงานข้อมูลรายจ่ายที่เพิ่ม</text>
+  <polyline points="1610,536.0 1310,536.0 1310,584.0 1610,584.0" fill="none" stroke="#000000" stroke-width="1.35" />
+  <line x1="1358" y1="536.0" x2="1358" y2="584.0" stroke="#000000" stroke-width="1.25" />
+  <text x="1334.0" y="566.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">D1</text>
+  <text x="1484.0" y="566.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">ข้อมูลผู้ใช้งาน</text>
+  <polyline points="1310,560.0 910,560.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="1110.0" y="555.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลผู้ใช้งาน</text>
+  <polyline points="1610,598.0 1310,598.0 1310,662.0 1610,662.0" fill="none" stroke="#000000" stroke-width="1.35" />
+  <line x1="1358" y1="598.0" x2="1358" y2="662.0" stroke="#000000" stroke-width="1.25" />
+  <text x="1334.0" y="636.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">D2</text>
+  <text x="1484.0" y="636.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">ข้อมูลธุรกรรม</text>
+  <polyline points="910,616.0 1310,616.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="1110.0" y="611.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายจ่ายที่เพิ่ม/แก้ไข/ลบ</text>
+  <polyline points="1310,644.0 910,644.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="1110.0" y="639.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลธุรกรรมรายจ่าย</text>
+  <polyline points="1610,676.0 1310,676.0 1310,724.0 1610,724.0" fill="none" stroke="#000000" stroke-width="1.35" />
+  <line x1="1358" y1="676.0" x2="1358" y2="724.0" stroke="#000000" stroke-width="1.25" />
+  <text x="1334.0" y="706.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">D3</text>
+  <text x="1484.0" y="706.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">หมวดหมู่รายการ</text>
+  <polyline points="1310,700.0 910,700.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="1110.0" y="695.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลหมวดหมู่รายการ</text>
+  <rect x="50" y="774" width="190" height="286" fill="#ffffff" stroke="#000000" stroke-width="1.35" />
+  <text x="145.0" y="923.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#000000">ผู้ใช้งานผ่านระบบline</text>
+  <rect x="670" y="774" width="240" height="286" rx="18" ry="18" fill="#ffffff" stroke="#000000" stroke-width="1.35" />
+  <line x1="670" y1="808" x2="910" y2="808" stroke="#000000" stroke-width="1.25" />
+  <text x="790.0" y="797" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" text-anchor="middle" fill="#000000">4.0</text>
+  <text x="790.0" y="940.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#000000">จัดการข้อมูลจากรูปภาพ</text>
+  <polyline points="240,832.0 670,832.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="827.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายรับจากรูปภาพใบเสร็จ</text>
+  <polyline points="240,860.0 670,860.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="855.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายจ่ายจากรูปภาพใบเสร็จ</text>
+  <polyline points="240,888.0 670,888.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="883.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายรับรูปภาพสลิปธนาคาร</text>
+  <polyline points="240,916.0 670,916.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="911.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายจ่ายรูปภาพสลิปธนาคาร</text>
+  <polyline points="670,952.0 240,952.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="947.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายการรายรับจากภาพใบเสร็จ</text>
+  <polyline points="670,980.0 240,980.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="975.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายการรายจ่ายจากภาพใบเสร็จ</text>
+  <polyline points="670,1008.0 240,1008.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="1003.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายการรายรับจากภาพสลิป</text>
+  <polyline points="670,1036.0 240,1036.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="1031.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายการรายจ่ายจากภาพสลิป</text>
+  <polyline points="1610,817.0 1310,817.0 1310,865.0 1610,865.0" fill="none" stroke="#000000" stroke-width="1.35" />
+  <line x1="1358" y1="817.0" x2="1358" y2="865.0" stroke="#000000" stroke-width="1.25" />
+  <text x="1334.0" y="847.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">D1</text>
+  <text x="1484.0" y="847.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">ข้อมูลผู้ใช้งาน</text>
+  <polyline points="1310,841.0 910,841.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="1110.0" y="836.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลผู้ใช้งาน</text>
+  <polyline points="1610,879.0 1310,879.0 1310,927.0 1610,927.0" fill="none" stroke="#000000" stroke-width="1.35" />
+  <line x1="1358" y1="879.0" x2="1358" y2="927.0" stroke="#000000" stroke-width="1.25" />
+  <text x="1334.0" y="909.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">D2</text>
+  <text x="1484.0" y="909.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">ข้อมูลธุรกรรม</text>
+  <polyline points="910,903.0 1310,903.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="1110.0" y="898.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายการธุรกรรมจากรูปภาพ</text>
+  <polyline points="1610,941.0 1310,941.0 1310,989.0 1610,989.0" fill="none" stroke="#000000" stroke-width="1.35" />
+  <line x1="1358" y1="941.0" x2="1358" y2="989.0" stroke="#000000" stroke-width="1.25" />
+  <text x="1334.0" y="971.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">D3</text>
+  <text x="1484.0" y="971.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">หมวดหมู่รายการ</text>
+  <polyline points="1310,965.0 910,965.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="1110.0" y="960.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลหมวดหมู่รายการ</text>
+  <polyline points="1610,1003.0 1310,1003.0 1310,1051.0 1610,1051.0" fill="none" stroke="#000000" stroke-width="1.35" />
+  <line x1="1358" y1="1003.0" x2="1358" y2="1051.0" stroke="#000000" stroke-width="1.25" />
+  <text x="1334.0" y="1033.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">D4</text>
+  <text x="1484.0" y="1033.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">ข้อมูลไฟล์สื่อ</text>
+  <polyline points="910,1027.0 1310,1027.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="1110.0" y="1022.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรูปภาพใบเสร็จและสลิปธนาคาร</text>
+  <rect x="50" y="1102" width="190" height="284" fill="#ffffff" stroke="#000000" stroke-width="1.35" />
+  <text x="145.0" y="1250.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#000000">ผู้ใช้งานผ่านระบบline</text>
+  <rect x="670" y="1102" width="240" height="284" rx="18" ry="18" fill="#ffffff" stroke="#000000" stroke-width="1.35" />
+  <line x1="670" y1="1136" x2="910" y2="1136" stroke="#000000" stroke-width="1.25" />
+  <text x="790.0" y="1125" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" text-anchor="middle" fill="#000000">5.0</text>
+  <text x="790.0" y="1267.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#000000">จัดการข้อมูลจากไฟล์เสียง</text>
+  <polyline points="240,1215.0 670,1215.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="1210.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายรับที่เพิ่มด้วยเสียง</text>
+  <polyline points="240,1243.0 670,1243.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="1238.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายจ่ายที่เพิ่มด้วยเสียง</text>
+  <polyline points="670,1279.0 240,1279.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="1274.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายการรายรับจากเสียง</text>
+  <polyline points="670,1307.0 240,1307.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="455.0" y="1302.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายการรายจ่ายจากเสียง</text>
+  <polyline points="1610,1144.0 1310,1144.0 1310,1192.0 1610,1192.0" fill="none" stroke="#000000" stroke-width="1.35" />
+  <line x1="1358" y1="1144.0" x2="1358" y2="1192.0" stroke="#000000" stroke-width="1.25" />
+  <text x="1334.0" y="1174.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">D1</text>
+  <text x="1484.0" y="1174.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">ข้อมูลผู้ใช้งาน</text>
+  <polyline points="1310,1168.0 910,1168.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="1110.0" y="1163.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลผู้ใช้งาน</text>
+  <polyline points="1610,1206.0 1310,1206.0 1310,1254.0 1610,1254.0" fill="none" stroke="#000000" stroke-width="1.35" />
+  <line x1="1358" y1="1206.0" x2="1358" y2="1254.0" stroke="#000000" stroke-width="1.25" />
+  <text x="1334.0" y="1236.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">D2</text>
+  <text x="1484.0" y="1236.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">ข้อมูลธุรกรรม</text>
+  <polyline points="910,1230.0 1310,1230.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="1110.0" y="1225.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลรายการธุรกรรมจากเสียง</text>
+  <polyline points="1610,1268.0 1310,1268.0 1310,1316.0 1610,1316.0" fill="none" stroke="#000000" stroke-width="1.35" />
+  <line x1="1358" y1="1268.0" x2="1358" y2="1316.0" stroke="#000000" stroke-width="1.25" />
+  <text x="1334.0" y="1298.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">D3</text>
+  <text x="1484.0" y="1298.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">หมวดหมู่รายการ</text>
+  <polyline points="1310,1292.0 910,1292.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="1110.0" y="1287.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลหมวดหมู่รายการ</text>
+  <polyline points="1610,1330.0 1310,1330.0 1310,1378.0 1610,1378.0" fill="none" stroke="#000000" stroke-width="1.35" />
+  <line x1="1358" y1="1330.0" x2="1358" y2="1378.0" stroke="#000000" stroke-width="1.25" />
+  <text x="1334.0" y="1360.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">D4</text>
+  <text x="1484.0" y="1360.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#000000">ข้อมูลไฟล์สื่อ</text>
+  <polyline points="910,1354.0 1310,1354.0" fill="none" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
+  <text x="1110.0" y="1349.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="16.5" text-anchor="middle" fill="#000000">ข้อมูลไฟล์เสียง</text>
+  <text x="830.0" y="1442" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Leelawadee UI, Tahoma, sans-serif" font-size="24" text-anchor="middle" fill="#000000"><tspan font-weight="bold">ภาพประกอบที่ 3.2</tspan> ภาพ Data Flow Diagram Level 1 (Process 1.0 - 5.0)</text>
+</svg>

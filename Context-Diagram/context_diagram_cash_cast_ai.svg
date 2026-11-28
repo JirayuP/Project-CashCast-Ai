@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="1490" viewBox="0 0 1220 1490">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#000000" />
+    </marker>
+  </defs>
+  <rect width="1220" height="1490" fill="#ffffff" />
+  <rect x="75" y="530" width="220" height="380" fill="#ffffff" stroke="#000000" stroke-width="1.3" />
+  <text x="185.0" y="726.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#000000">ผู้ใช้งานผ่านระบบline</text>
+  <rect x="855" y="530" width="280" height="380" rx="26" ry="26" fill="#ffffff" stroke="#000000" stroke-width="1.3" />
+  <line x1="855" y1="570" x2="1135" y2="570" stroke="#000000" stroke-width="1.3" />
+  <text x="995.0" y="557" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="18" text-anchor="middle" fill="#000000">0</text>
+  <text x="995.0" y="724.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#000000">ระบบบันทึกและพยากรณ์</text>
+  <text x="995.0" y="750.0" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#000000">กระแสเงินสด</text>
+  <polyline points="87.0,530 87.0,54 1105.0,54 1105.0,530" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="49" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลผู้ใช้งานเข้าสู่ระบบ LINE</text>
+  <polyline points="99.2,530 99.2,82 1091.2,82 1091.2,530" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="77" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลรายรับที่ต้องการเพิ่ม</text>
+  <polyline points="111.5,530 111.5,110 1077.5,110 1077.5,530" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="105" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลรายรับที่แก้ไข</text>
+  <polyline points="123.8,530 123.8,138 1063.8,138 1063.8,530" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="133" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลรายรับที่ลบ</text>
+  <polyline points="136.0,530 136.0,166 1050.0,166 1050.0,530" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="161" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลรายจ่ายที่ต้องการเพิ่ม</text>
+  <polyline points="148.2,530 148.2,194 1036.2,194 1036.2,530" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="189" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลรายจ่ายที่แก้ไข</text>
+  <polyline points="160.5,530 160.5,222 1022.5,222 1022.5,530" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="217" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลรายจ่ายที่ลบ</text>
+  <polyline points="172.8,530 172.8,250 1008.8,250 1008.8,530" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="245" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลรายรับจากรูปภาพใบเสร็จ</text>
+  <polyline points="185.0,530 185.0,278 995.0,278 995.0,530" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="273" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลรายจ่ายจากรูปภาพใบเสร็จ</text>
+  <polyline points="197.2,530 197.2,306 981.2,306 981.2,530" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="301" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลรายรับรูปภาพสลิปธนาคาร</text>
+  <polyline points="209.5,530 209.5,334 967.5,334 967.5,530" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="329" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลรายจ่ายรูปภาพสลิปธนาคาร</text>
+  <polyline points="221.8,530 221.8,362 953.8,362 953.8,530" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="357" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลรายรับที่เพิ่มด้วยเสียง</text>
+  <polyline points="234.0,530 234.0,390 940.0,390 940.0,530" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="385" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลรายจ่ายที่เพิ่มด้วยเสียง</text>
+  <polyline points="246.2,530 246.2,418 926.2,418 926.2,530" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="413" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลการค้นหาและกรองประวัติรายการรายรับ</text>
+  <polyline points="258.5,530 258.5,446 912.5,446 912.5,530" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="441" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลการค้นหาและกรองประวัติรายการายจ่าย</text>
+  <polyline points="270.8,530 270.8,474 898.8,474 898.8,530" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="469" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลค้นหารายงานสรุปรายรับ-รายจ่ายรายวัน</text>
+  <polyline points="283.0,530 283.0,502 885.0,502 885.0,530" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="497" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลค้นหารายงานสรุปรายรับ-รายจ่ายรายเดือน</text>
+  <polyline points="295,588 855,588" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="583" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลค้นหาแดชบอร์ดสรุปรายรับ-รายจ่ายรายวัน</text>
+  <polyline points="295,616 855,616" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="611" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลค้นหาแดชบอร์ดสรุปรายรับ-รายจ่ายรายเดือน</text>
+  <polyline points="295,643 855,643" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="638" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลค้นหาแดชบอร์ดรายรับ-รายจ่ายตามหมวดหมู่</text>
+  <polyline points="295,671 855,671" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="666" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลค้นหาผลการพยากรณ์แนวโน้มรายรับ</text>
+  <polyline points="295,699 855,699" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="694" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลค้นหาผลการพยากรณ์แนวโน้มรายจ่าย</text>
+  <polyline points="295,726 855,726" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="721" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลค้นหากราฟคาดการณ์กระแสเงินสด</text>
+  <polyline points="295,754 855,754" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="749" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลการส่งออกประวัติรายการธุรกรรมไฟล์ CSV</text>
+  <polyline points="295,781 855,781" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="776" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลการส่งออกประวัติรายการธุรกรรมไฟล์ Excel</text>
+  <polyline points="295,809 855,809" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="804" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลการส่งออกประวัติรายการธุรกรรมไฟล์ PDF</text>
+  <polyline points="855,837 295,837" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="832" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลการเข้าสู่ระบบผู้ใช้งาน</text>
+  <polyline points="855,864 295,864" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="859" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">รายงานข้อมูลรายรับที่เพิ่ม</text>
+  <polyline points="855,892 295,892" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="887" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">รายงานข้อมูลรายจ่ายที่เพิ่ม</text>
+  <polyline points="885.0,910 885.0,938 283.0,938 283.0,910" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="933" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลรายการรายรับจากภาพสลิป</text>
+  <polyline points="898.8,910 898.8,966 270.8,966 270.8,910" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="961" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลรายการรายจ่ายจากภาพสลิป</text>
+  <polyline points="912.5,910 912.5,994 258.5,994 258.5,910" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="989" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลรายการรายรับจากภาพใบเสร็จ</text>
+  <polyline points="926.2,910 926.2,1022 246.2,1022 246.2,910" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="1017" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลรายการรายจ่ายจากภาพใบเสร็จ</text>
+  <polyline points="940.0,910 940.0,1050 234.0,1050 234.0,910" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="1045" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลรายการรายรับจากเสียง</text>
+  <polyline points="953.8,910 953.8,1078 221.8,1078 221.8,910" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="1073" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ข้อมูลรายการรายจ่ายจากเสียง</text>
+  <polyline points="967.5,910 967.5,1106 209.5,1106 209.5,910" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="1101" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">รายการข้อมูลประวัติรายรับ-รายจ่าย</text>
+  <polyline points="981.2,910 981.2,1134 197.2,1134 197.2,910" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="1129" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">รายงานสรุปรายรับ-รายจ่ายรายวัน</text>
+  <polyline points="995.0,910 995.0,1162 185.0,1162 185.0,910" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="1157" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">รายงานสรุปรายรับ-รายจ่ายรายเดือน</text>
+  <polyline points="1008.8,910 1008.8,1190 172.8,1190 172.8,910" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="1185" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">รายงานแดชบอร์ดกราฟกระแสเงินสดรายวัน</text>
+  <polyline points="1022.5,910 1022.5,1218 160.5,1218 160.5,910" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="1213" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">รายงานแดชบอร์ดกราฟกระแสเงินสดรายเดือน</text>
+  <polyline points="1036.2,910 1036.2,1246 148.2,1246 148.2,910" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="1241" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">รายงานกราฟสัดส่วนรายรับ-รายจ่ายตามหมวดหมู่</text>
+  <polyline points="1050.0,910 1050.0,1274 136.0,1274 136.0,910" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="1269" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">รายงานผลการพยากรณ์แนวโน้มรายรับ</text>
+  <polyline points="1063.8,910 1063.8,1302 123.8,1302 123.8,910" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="1297" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">รายงานผลการพยากรณ์แนวโน้มรายจ่าย</text>
+  <polyline points="1077.5,910 1077.5,1330 111.5,1330 111.5,910" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="1325" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ไฟล์ประวัติธุรกรรม CSV</text>
+  <polyline points="1091.2,910 1091.2,1358 99.2,1358 99.2,910" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="1353" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ไฟล์ประวัติธุรกรรม Excel</text>
+  <polyline points="1105.0,910 1105.0,1386 87.0,1386 87.0,910" fill="none" stroke="#000000" stroke-width="1.1" marker-end="url(#arrow)" />
+  <text x="575" y="1381" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="15" text-anchor="middle" fill="#000000">ไฟล์ประวัติธุรกรรม PDF</text>
+  <text x="610.0" y="1455" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="22" text-anchor="middle" fill="#000000"><tspan font-weight="bold">ภาพประกอบที่ 3.1</tspan> ภาพ Context Diagram</text>
+</svg>
