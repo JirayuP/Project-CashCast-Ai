@@ -150,7 +150,7 @@
   <line x1="240" y1="325" x2="670" y2="325" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
   <text x="455" y="320" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="16" text-anchor="middle" fill="#000000">ข้อมูลหมวดหมู่รายจ่ายที่ต้องการเพิ่ม</text>
   <line x1="670" y1="361" x2="240" y2="361" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
-  <text x="455" y="356" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="16" text-anchor="middle" fill="#000000">ข้อมูลหมวดหมู่รายการรายรับ-รายจ่าย</text>
+  <text x="455" y="356" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="16" text-anchor="middle" fill="#000000">ข้อมูลหมวดหมู่รายรับ-รายจ่ายที่เพิ่ม</text>
   <line x1="1310" y1="286" x2="910" y2="286" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
   <text x="1110" y="281" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="16" text-anchor="middle" fill="#000000">ข้อมูลผู้ใช้งาน</text>
   <line x1="910" y1="342" x2="1310" y2="342" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
@@ -160,9 +160,9 @@
   <line x1="240" y1="544" x2="670" y2="544" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
   <text x="455" y="539" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="16" text-anchor="middle" fill="#000000">ข้อมูลรายรับที่ต้องการเพิ่ม</text>
   <line x1="240" y1="572" x2="670" y2="572" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
-  <text x="455" y="567" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="16" text-anchor="middle" fill="#000000">ข้อมูลรายรับที่แก้ไข</text>
+  <text x="455" y="567" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="16" text-anchor="middle" fill="#000000">ข้อมูลรายรับที่ต้องการแก้ไข</text>
   <line x1="240" y1="600" x2="670" y2="600" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
-  <text x="455" y="595" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="16" text-anchor="middle" fill="#000000">ข้อมูลรายรับที่ลบ</text>
+  <text x="455" y="595" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="16" text-anchor="middle" fill="#000000">ข้อมูลรายรับที่ต้องการลบ</text>
   <line x1="670" y1="636" x2="240" y2="636" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
   <text x="455" y="631" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="16" text-anchor="middle" fill="#000000">รายงานข้อมูลรายรับที่เพิ่ม</text>
   <line x1="1310" y1="516" x2="910" y2="516" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
@@ -176,9 +176,9 @@
   <line x1="240" y1="836" x2="670" y2="836" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
   <text x="455" y="831" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="16" text-anchor="middle" fill="#000000">ข้อมูลรายจ่ายที่ต้องการเพิ่ม</text>
   <line x1="240" y1="864" x2="670" y2="864" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
-  <text x="455" y="859" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="16" text-anchor="middle" fill="#000000">ข้อมูลรายจ่ายที่แก้ไข</text>
+  <text x="455" y="859" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="16" text-anchor="middle" fill="#000000">ข้อมูลรายจ่ายที่ต้องการแก้ไข</text>
   <line x1="240" y1="892" x2="670" y2="892" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
-  <text x="455" y="887" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="16" text-anchor="middle" fill="#000000">ข้อมูลรายจ่ายที่ลบ</text>
+  <text x="455" y="887" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="16" text-anchor="middle" fill="#000000">ข้อมูลรายจ่ายที่ต้องการลบ</text>
   <line x1="670" y1="928" x2="240" y2="928" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />
   <text x="455" y="923" font-family="TH Sarabun New, TH SarabunPSK, Sarabun, Tahoma, sans-serif" font-size="16" text-anchor="middle" fill="#000000">รายงานข้อมูลรายจ่ายที่เพิ่ม</text>
   <line x1="1310" y1="808" x2="910" y2="808" stroke="#000000" stroke-width="1.15" marker-end="url(#arrow)" />

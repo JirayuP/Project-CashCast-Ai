@@ -16,7 +16,9 @@
   - `dfd_level1_part1_cash_cast_ai.svg`
   - `dfd_level1_part1_cash_cast_ai.drawio`
 - **ส่วนที่ 2 (ต่อ) (Process 7.0 – 10.0):**
-  - `part2.drawio`
+  - `dfd_level1_part2_cash_cast_ai.png`
+  - `dfd_level1_part2_cash_cast_ai.svg`
+  - `dfd_level1_part2_cash_cast_ai.drawio`
 
 ## สรุป Process หลักและ Data Store
 - **Processes (1.0 – 10.0):** จัดการข้อมูลผู้ใช้, การจัดหมวดหมู่รายการ, จัดการรายรับ, จัดการรายจ่าย, สกัดข้อความจากรูปภาพ(OCR), สกัดข้อความจากไฟล์เสียง (speech to text), จัดทำข้อมูลรายงาน, จัดทำแดชบอร์ด, พยากรณ์แนวโน้มกระแสเงินสด, ส่งออกข้อมูลธุรกรรม
