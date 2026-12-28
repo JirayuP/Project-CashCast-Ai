@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram id="dfd-level1-part1-cash-cast-ai" name="DFD Level 1 (Process 1.0 - 6.0)">
-    <mxGraphModel dx="1794" dy="928" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1660" pageHeight="1884" math="0" shadow="0">
+    <mxGraphModel dx="2346" dy="1279" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1660" pageHeight="1884" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -606,6 +606,465 @@
         </mxCell>
         <mxCell id="caption" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=24;" value="&lt;b&gt;ภาพประกอบที่ 3.2&lt;/b&gt; ภาพ Data Flow Diagram Level 1 (Process 1.0 - 6.0)" vertex="1">
           <mxGeometry height="36" width="840" x="410" y="1820" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=20;fontStyle=1;" value="ผู้ใช้งานผ่านระบบline" vertex="1">
+          <mxGeometry height="328" width="190" x="65" y="1961" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-2" parent="1" style="swimlane;rounded=1;arcSize=10;whiteSpace=wrap;html=1;startSize=34;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=0;swimlaneFillColor=#ffffff;" value="7.0" vertex="1">
+          <mxGeometry height="328" width="240" x="685" y="1961" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-3" parent="2KnbmYbfyeEtjgrfNt0M-2" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=20;fontStyle=1;" value="จัดทำข้อมูลรายงาน" vertex="1">
+          <mxGeometry height="286" width="224" x="8" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-4" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="255" y="2100" as="sourcePoint" />
+            <mxPoint x="685" y="2100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-5" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลรายงานสรุปรายรับ-รายจ่ายรายวันที่ค้นหา" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="2078" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-6" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="255" y="2128" as="sourcePoint" />
+            <mxPoint x="685" y="2128" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-7" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลรายงานสรุปรายรับ-รายจ่ายรายเดือนที่ค้นหา" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="2106" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-8" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="2164" as="sourcePoint" />
+            <mxPoint x="255" y="2164" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-9" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="รายงานสรุปรายรับ-รายจ่ายรายวัน" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="2142" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-10" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="2192" as="sourcePoint" />
+            <mxPoint x="255" y="2192" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-11" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="รายงานสรุปรายรับ-รายจ่ายรายเดือน" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="2170" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-12" parent="1" style="shape=partialRectangle;top=1;left=1;bottom=1;right=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="D2" vertex="1">
+          <mxGeometry height="64" width="48" x="1325" y="2009" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-13" parent="1" style="shape=partialRectangle;top=1;left=0;bottom=1;right=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="ข้อมูลรายรับ" vertex="1">
+          <mxGeometry height="64" width="252" x="1373" y="2009" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-14" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="925" y="2027" as="sourcePoint" />
+            <mxPoint x="1325" y="2027" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-15" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลค้นหารายงานสรุปรายรับ" vertex="1">
+          <mxGeometry height="20" width="380" x="935" y="2005" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-16" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1325" y="2055" as="sourcePoint" />
+            <mxPoint x="925" y="2055" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-17" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลรายรับรายวันและรายเดือน" vertex="1">
+          <mxGeometry height="20" width="380" x="935" y="2033" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-18" parent="1" style="shape=partialRectangle;top=1;left=1;bottom=1;right=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="D3" vertex="1">
+          <mxGeometry height="64" width="48" x="1325" y="2087" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-19" parent="1" style="shape=partialRectangle;top=1;left=0;bottom=1;right=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="ข้อมูลรายจ่าย" vertex="1">
+          <mxGeometry height="64" width="252" x="1373" y="2087" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-20" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="925" y="2105" as="sourcePoint" />
+            <mxPoint x="1325" y="2105" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-21" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลค้นหารายงานสรุปรายจ่าย" vertex="1">
+          <mxGeometry height="20" width="380" x="935" y="2083" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-22" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1325" y="2133" as="sourcePoint" />
+            <mxPoint x="925" y="2133" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-23" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลรายจ่ายรายวันและรายเดือน" vertex="1">
+          <mxGeometry height="20" width="380" x="935" y="2111" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-24" parent="1" style="shape=partialRectangle;top=1;left=1;bottom=1;right=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="D4" vertex="1">
+          <mxGeometry height="48" width="48" x="1325" y="2165" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-25" parent="1" style="shape=partialRectangle;top=1;left=0;bottom=1;right=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="หมวดหมู่รายการ" vertex="1">
+          <mxGeometry height="48" width="252" x="1373" y="2165" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-26" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1325" y="2189" as="sourcePoint" />
+            <mxPoint x="925" y="2189" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-27" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลหมวดหมู่รายการ" vertex="1">
+          <mxGeometry height="20" width="380" x="935" y="2167" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-28" parent="1" style="shape=partialRectangle;top=1;left=1;bottom=1;right=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="D5" vertex="1">
+          <mxGeometry height="48" width="48" x="1325" y="2227" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-29" parent="1" style="shape=partialRectangle;top=1;left=0;bottom=1;right=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="ข้อมูลไฟล์สื่อ" vertex="1">
+          <mxGeometry height="48" width="252" x="1373" y="2227" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-30" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1325" y="2251" as="sourcePoint" />
+            <mxPoint x="925" y="2251" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-31" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลไฟล์สื่อหลักฐาน" vertex="1">
+          <mxGeometry height="20" width="380" x="935" y="2229" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=20;fontStyle=1;" value="ผู้ใช้งานผ่านระบบline" vertex="1">
+          <mxGeometry height="242" width="190" x="65" y="2331" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-33" parent="1" style="swimlane;rounded=1;arcSize=10;whiteSpace=wrap;html=1;startSize=34;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=0;swimlaneFillColor=#ffffff;" value="8.0" vertex="1">
+          <mxGeometry height="242" width="240" x="685" y="2331" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-34" parent="2KnbmYbfyeEtjgrfNt0M-33" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=20;fontStyle=1;" value="จัดทำแดชบอร์ด" vertex="1">
+          <mxGeometry height="200" width="224" x="8" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-35" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="255" y="2399" as="sourcePoint" />
+            <mxPoint x="685" y="2399" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-36" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลแดชบอร์ดสรุปรายรับ-รายจ่ายรายวันที่ค้นหา" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="2377" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-37" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="255" y="2427" as="sourcePoint" />
+            <mxPoint x="685" y="2427" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-38" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลแดชบอร์ดสรุปรายรับ-รายจ่ายรายเดือนที่ค้นหา" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="2405" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-39" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="255" y="2455" as="sourcePoint" />
+            <mxPoint x="685" y="2455" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-40" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลแดชบอร์ดรายรับ-รายจ่ายตามหมวดหมู่ที่ค้นหา" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="2433" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-41" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="2491" as="sourcePoint" />
+            <mxPoint x="255" y="2491" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-42" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="รายงานแดชบอร์ดกราฟกระแสเงินสดรายวัน" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="2469" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-43" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="2519" as="sourcePoint" />
+            <mxPoint x="255" y="2519" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-44" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="รายงานแดชบอร์ดกราฟกระแสเงินสดรายเดือน" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="2497" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-45" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="2547" as="sourcePoint" />
+            <mxPoint x="255" y="2547" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-46" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="รายงานกราฟสัดส่วนรายรับ-รายจ่ายตามหมวดหมู่" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="2525" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-47" parent="1" style="shape=partialRectangle;top=1;left=1;bottom=1;right=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="D2" vertex="1">
+          <mxGeometry height="48" width="48" x="1325" y="2383" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-48" parent="1" style="shape=partialRectangle;top=1;left=0;bottom=1;right=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="ข้อมูลรายรับ" vertex="1">
+          <mxGeometry height="48" width="252" x="1373" y="2383" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-49" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1325" y="2407" as="sourcePoint" />
+            <mxPoint x="925" y="2407" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-50" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลสรุปรายรับสำหรับแดชบอร์ด" vertex="1">
+          <mxGeometry height="20" width="380" x="935" y="2385" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-51" parent="1" style="shape=partialRectangle;top=1;left=1;bottom=1;right=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="D3" vertex="1">
+          <mxGeometry height="48" width="48" x="1325" y="2445" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-52" parent="1" style="shape=partialRectangle;top=1;left=0;bottom=1;right=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="ข้อมูลรายจ่าย" vertex="1">
+          <mxGeometry height="48" width="252" x="1373" y="2445" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-53" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1325" y="2469" as="sourcePoint" />
+            <mxPoint x="925" y="2469" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-54" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลสรุปรายจ่ายสำหรับแดชบอร์ด" vertex="1">
+          <mxGeometry height="20" width="380" x="935" y="2447" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-55" parent="1" style="shape=partialRectangle;top=1;left=1;bottom=1;right=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="D4" vertex="1">
+          <mxGeometry height="48" width="48" x="1325" y="2507" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-56" parent="1" style="shape=partialRectangle;top=1;left=0;bottom=1;right=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="หมวดหมู่รายการ" vertex="1">
+          <mxGeometry height="48" width="252" x="1373" y="2507" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-57" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1325" y="2531" as="sourcePoint" />
+            <mxPoint x="925" y="2531" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-58" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลหมวดหมู่รายการ" vertex="1">
+          <mxGeometry height="20" width="380" x="935" y="2509" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-59" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=20;fontStyle=1;" value="ผู้ใช้งานผ่านระบบline" vertex="1">
+          <mxGeometry height="250" width="190" x="65" y="2615" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-60" parent="1" style="swimlane;rounded=1;arcSize=10;whiteSpace=wrap;html=1;startSize=34;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=0;swimlaneFillColor=#ffffff;" value="9.0" vertex="1">
+          <mxGeometry height="250" width="240" x="685" y="2615" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-61" parent="2KnbmYbfyeEtjgrfNt0M-60" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=20;fontStyle=1;" value="พยากรณ์แนวโน้มกระแสเงินสด" vertex="1">
+          <mxGeometry height="208" width="224" x="8" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-62" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="255" y="2687" as="sourcePoint" />
+            <mxPoint x="685" y="2687" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-63" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลค้นหาผลการพยากรณ์แนวโน้มรายรับ" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="2665" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-64" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="255" y="2715" as="sourcePoint" />
+            <mxPoint x="685" y="2715" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-65" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลค้นหาผลการพยากรณ์แนวโน้มรายจ่าย" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="2693" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-66" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="255" y="2743" as="sourcePoint" />
+            <mxPoint x="685" y="2743" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-67" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลค้นหากราฟคาดการณ์กระแสเงินสด" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="2721" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-68" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="2779" as="sourcePoint" />
+            <mxPoint x="255" y="2779" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-69" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="รายงานผลการพยากรณ์แนวโน้มรายรับ" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="2757" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-70" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="2807" as="sourcePoint" />
+            <mxPoint x="255" y="2807" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-71" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="รายงานผลการพยากรณ์แนวโน้มรายจ่าย" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="2785" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-72" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="2835" as="sourcePoint" />
+            <mxPoint x="255" y="2835" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-73" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="รายงานกราฟคาดการณ์กระแสเงินสด" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="2813" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-74" parent="1" style="shape=partialRectangle;top=1;left=1;bottom=1;right=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="D2" vertex="1">
+          <mxGeometry height="48" width="48" x="1325" y="2663" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-75" parent="1" style="shape=partialRectangle;top=1;left=0;bottom=1;right=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="ข้อมูลรายรับ" vertex="1">
+          <mxGeometry height="48" width="252" x="1373" y="2663" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-76" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1325" y="2687" as="sourcePoint" />
+            <mxPoint x="925" y="2687" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-77" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลรายรับย้อนหลัง" vertex="1">
+          <mxGeometry height="20" width="380" x="935" y="2665" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-78" parent="1" style="shape=partialRectangle;top=1;left=1;bottom=1;right=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="D3" vertex="1">
+          <mxGeometry height="48" width="48" x="1325" y="2725" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-79" parent="1" style="shape=partialRectangle;top=1;left=0;bottom=1;right=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="ข้อมูลรายจ่าย" vertex="1">
+          <mxGeometry height="48" width="252" x="1373" y="2725" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-80" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1325" y="2749" as="sourcePoint" />
+            <mxPoint x="925" y="2749" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-81" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลรายจ่ายย้อนหลัง" vertex="1">
+          <mxGeometry height="20" width="380" x="935" y="2727" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-82" parent="1" style="shape=partialRectangle;top=1;left=1;bottom=1;right=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="D6" vertex="1">
+          <mxGeometry height="64" width="48" x="1325" y="2787" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-83" parent="1" style="shape=partialRectangle;top=1;left=0;bottom=1;right=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="ข้อมูลผลการพยากรณ์" vertex="1">
+          <mxGeometry height="64" width="252" x="1373" y="2787" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-84" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="925" y="2805" as="sourcePoint" />
+            <mxPoint x="1325" y="2805" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-85" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลผลการพยากรณ์กระแสเงินสด" vertex="1">
+          <mxGeometry height="20" width="380" x="935" y="2783" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-86" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1325" y="2833" as="sourcePoint" />
+            <mxPoint x="925" y="2833" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-87" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลแนวโน้มและค่าคาดการณ์" vertex="1">
+          <mxGeometry height="20" width="380" x="935" y="2811" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-88" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=20;fontStyle=1;" value="ผู้ใช้งานผ่านระบบline" vertex="1">
+          <mxGeometry height="242" width="190" x="65" y="2907" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-89" parent="1" style="swimlane;rounded=1;arcSize=10;whiteSpace=wrap;html=1;startSize=34;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=0;swimlaneFillColor=#ffffff;" value="10.0" vertex="1">
+          <mxGeometry height="242" width="240" x="685" y="2907" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-90" parent="2KnbmYbfyeEtjgrfNt0M-89" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=20;fontStyle=1;" value="ส่งออกข้อมูลธุรกรรม" vertex="1">
+          <mxGeometry height="200" width="224" x="8" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-91" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="255" y="2975" as="sourcePoint" />
+            <mxPoint x="685" y="2975" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-92" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลการส่งออกประวัติรายการธุรกรรมไฟล์ CSV" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="2953" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-93" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="255" y="3003" as="sourcePoint" />
+            <mxPoint x="685" y="3003" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-94" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลการส่งออกประวัติรายการธุรกรรมไฟล์ Excel" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="2981" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-95" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="255" y="3031" as="sourcePoint" />
+            <mxPoint x="685" y="3031" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-96" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลการส่งออกประวัติรายการธุรกรรมไฟล์ PDF" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="3009" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-97" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="3067" as="sourcePoint" />
+            <mxPoint x="255" y="3067" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-98" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ไฟล์ประวัติธุรกรรม CSV" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="3045" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-99" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="3095" as="sourcePoint" />
+            <mxPoint x="255" y="3095" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-100" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ไฟล์ประวัติธุรกรรม Excel" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="3073" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-101" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="3123" as="sourcePoint" />
+            <mxPoint x="255" y="3123" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-102" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ไฟล์ประวัติธุรกรรม PDF" vertex="1">
+          <mxGeometry height="20" width="410" x="265" y="3101" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-103" parent="1" style="shape=partialRectangle;top=1;left=1;bottom=1;right=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="D2" vertex="1">
+          <mxGeometry height="48" width="48" x="1325" y="2959" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-104" parent="1" style="shape=partialRectangle;top=1;left=0;bottom=1;right=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="ข้อมูลรายรับ" vertex="1">
+          <mxGeometry height="48" width="252" x="1373" y="2959" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-105" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1325" y="2983" as="sourcePoint" />
+            <mxPoint x="925" y="2983" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-106" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลประวัติรายรับสำหรับส่งออก" vertex="1">
+          <mxGeometry height="20" width="380" x="935" y="2961" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-107" parent="1" style="shape=partialRectangle;top=1;left=1;bottom=1;right=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="D3" vertex="1">
+          <mxGeometry height="48" width="48" x="1325" y="3021" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-108" parent="1" style="shape=partialRectangle;top=1;left=0;bottom=1;right=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="ข้อมูลรายจ่าย" vertex="1">
+          <mxGeometry height="48" width="252" x="1373" y="3021" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-109" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1325" y="3045" as="sourcePoint" />
+            <mxPoint x="925" y="3045" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-110" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลประวัติรายจ่ายสำหรับส่งออก" vertex="1">
+          <mxGeometry height="20" width="380" x="935" y="3023" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-111" parent="1" style="shape=partialRectangle;top=1;left=1;bottom=1;right=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="D4" vertex="1">
+          <mxGeometry height="48" width="48" x="1325" y="3083" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-112" parent="1" style="shape=partialRectangle;top=1;left=0;bottom=1;right=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.35;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=18;fontStyle=1;" value="หมวดหมู่รายการ" vertex="1">
+          <mxGeometry height="48" width="252" x="1373" y="3083" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-113" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.15;edgeStyle=orthogonalEdgeStyle;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1325" y="3107" as="sourcePoint" />
+            <mxPoint x="925" y="3107" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-114" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=bottom;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=16.5;" value="ข้อมูลหมวดหมู่รายการ" vertex="1">
+          <mxGeometry height="20" width="380" x="935" y="3085" as="geometry" />
+        </mxCell>
+        <mxCell id="2KnbmYbfyeEtjgrfNt0M-115" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;fontFamily=TH Sarabun New;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DTH%2BSarabun%2BNew;fontSize=24;" value="&lt;b&gt;ภาพประกอบที่ 3.2&lt;/b&gt; ภาพ Data Flow Diagram Level 1 (ต่อ) (Process 7.0 - 10.0)" vertex="1">
+          <mxGeometry height="36" width="840" x="425" y="3183" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
